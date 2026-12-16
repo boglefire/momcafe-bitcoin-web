@@ -150,7 +150,10 @@ def collect_recent_prices(
     weeks = _aggregate_weeks(candles)
 
     refresh_day = monday_of(now.astimezone(KST).date()) - dt.timedelta(days=7)
-    expected = set(week_range(refresh_day, now.astimezone(KST).date()))
+    # Daily candles open at 00:00 UTC (09:00 KST). Between KST Monday 00:00 and
+    # 09:00 the new KST week has no candle yet, so coverage is required only up
+    # to the latest observed day; _validate_freshness already rejects stale data.
+    expected = set(week_range(refresh_day, dt.date.fromisoformat(observed_through)))
     if not expected.issubset(weeks):
         missing = ", ".join(sorted(expected - set(weeks)))
         raise PriceCollectionError(f"BTC response has missing weekly coverage: {missing}")
@@ -189,7 +192,7 @@ def collect_price_history(
     observed_through = _validate_freshness(candles, now)
     weeks = _aggregate_weeks(candles)
     weeks = {week: values for week, values in weeks.items() if week >= first_week.isoformat()}
-    expected = set(week_range(first_week, now.astimezone(KST).date()))
+    expected = set(week_range(first_week, dt.date.fromisoformat(observed_through)))
     if not expected.issubset(weeks):
         missing = sorted(expected - set(weeks))
         preview = ", ".join(missing[:5])

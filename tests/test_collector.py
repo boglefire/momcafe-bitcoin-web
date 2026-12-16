@@ -14,6 +14,7 @@ from collector.price import (
     PriceCollectionError,
     _aggregate_weeks,
     _as_rows,
+    collect_recent_prices,
 )
 from collector.snapshot import SnapshotError, build_snapshot, load_snapshot, write_snapshot
 from collector.time_utils import KST
@@ -67,6 +68,32 @@ class CollectorContractTests(unittest.TestCase):
             request_days=29,
             refresh_from="2026-08-17",
         )
+
+    def test_new_kst_week_before_first_utc_candle_is_not_missing_coverage(self) -> None:
+        # KST Monday 02:29 = UTC Sunday 17:29: the first daily candle of the new
+        # KST week (UTC Monday 00:00 = KST 09:00) does not exist yet.
+        now = dt.datetime(2026, 12, 14, 2, 29, tzinfo=KST)
+        first = dt.datetime(2026, 11, 15, tzinfo=dt.timezone.utc)
+        rows = [
+            [int((first + dt.timedelta(days=i)).timestamp()), 90, 110, 100, 100 + i, 1]
+            for i in range(29)  # through UTC 2026-12-13 (in-progress candle)
+        ]
+
+        class FakeResponse:
+            def raise_for_status(self) -> None:
+                pass
+
+            def json(self) -> list[list[float]]:
+                return list(reversed(rows))
+
+        class FakeSession:
+            def get(self, *args: object, **kwargs: object) -> FakeResponse:
+                return FakeResponse()
+
+        prices = collect_recent_prices(now, session=FakeSession())  # type: ignore[arg-type]
+        self.assertEqual(prices.observed_through, "2026-12-13")
+        self.assertIn("2026-12-07", prices.weeks)
+        self.assertNotIn("2026-12-14", prices.weeks)
 
     def test_rate_limit_is_a_hard_error_not_partial_success(self) -> None:
         with self.assertRaisesRegex(PriceCollectionError, "rate limit"):
