@@ -2,7 +2,7 @@
   "schemaVersion": 4,
   "timezone": "Asia/Seoul",
   "weekStart": "MON",
-  "updatedAt": "2026-12-18T18:28:32.017496+09:00",
+  "updatedAt": "2026-12-19T18:04:18.058281+09:00",
   "series": [
     {
       "week": "2016-03-07",
@@ -9554,23 +9554,23 @@
       "realizedVolatility": 10.093269441330635,
       "rangePct": 12.09502505862945,
       "priceObservations": 7,
-      "nextWeekClose": 44567.63,
-      "nextWeekReturn": -0.06308326536103803,
+      "nextWeekClose": 46978.96,
+      "nextWeekReturn": -0.012391419513794966,
       "periodStatus": "complete"
     },
     {
       "week": "2026-12-14",
       "postCount": 2,
-      "btcMean": 44652.234,
-      "btcClose": 44567.63,
+      "btcMean": 45228.19166666667,
+      "btcClose": 46978.96,
       "btcOpen": 47568.4,
       "btcHigh": 48001.9,
       "btcLow": 42450.0,
-      "btcVolume": 73971.95442173,
-      "btcExchangeClose": 44567.63,
-      "realizedVolatility": 5.506585190524742,
+      "btcVolume": 88218.93372551,
+      "btcExchangeClose": 46978.96,
+      "realizedVolatility": 6.477944150645653,
       "rangePct": 13.0786808009423,
-      "priceObservations": 5,
+      "priceObservations": 6,
       "nextWeekClose": null,
       "nextWeekReturn": null,
       "periodStatus": "in_progress"
@@ -9581,7 +9581,7 @@
       "week": "2026-12-14",
       "periodStatus": "in_progress",
       "posts": 2,
-      "btcClose": 44567.63,
+      "btcClose": 46978.96,
       "nextWeekReturn": null
     }
   },
@@ -9590,7 +9590,7 @@
     "price": {
       "status": "ok",
       "source": "Coinbase Exchange BTC-USD",
-      "observedThrough": "2026-12-18",
+      "observedThrough": "2026-12-19",
       "requestedDays": 29,
       "refreshFrom": "2026-12-07",
       "enrichment": "incremental",
@@ -9598,10 +9598,14 @@
       "ohlcvMethod": "coinbase_daily_kst_week_v4"
     },
     "posts": {
-      "status": "ok",
+      "status": "degraded",
       "sourceCount": 21,
       "refreshFrom": "2026-12-07",
-      "failures": []
+      "failures": [
+        "daum:ut:ConnectTimeout",
+        "daum:SqBK:ConnectTimeout",
+        "daum:YfAr:ConnectTimeout"
+      ]
     }
   },
   "meta": {
@@ -9623,7 +9627,7 @@
       },
       "transform": "weekly diff(log1p(posts)) and log(close_t/close_t-1)",
       "adfPValues": {
-        "attentionChange": 2.3736702404649914e-30,
+        "attentionChange": 2.3736702404649235e-30,
         "btcReturn": 0.0
       },
       "multipleTesting": "Benjamini-Hochberg FDR across both directions and lags",
@@ -9631,30 +9635,30 @@
         {
           "direction": "attention_to_return",
           "lag": 1,
-          "fStatistic": 0.0033121754185775143,
-          "pValue": 0.954126483727741,
-          "qValue": 0.954126483727741
+          "fStatistic": 0.007669258318433545,
+          "pValue": 0.9302464458600279,
+          "qValue": 0.9302464458600279
         },
         {
           "direction": "attention_to_return",
           "lag": 2,
-          "fStatistic": 0.12838690533611388,
-          "pValue": 0.8795391384150709,
-          "qValue": 0.954126483727741
+          "fStatistic": 0.1639549791691732,
+          "pValue": 0.8488213290008891,
+          "qValue": 0.9302464458600279
         },
         {
           "direction": "attention_to_return",
           "lag": 3,
-          "fStatistic": 0.3252345904600739,
-          "pValue": 0.8071255809746805,
-          "qValue": 0.954126483727741
+          "fStatistic": 0.34558068272906717,
+          "pValue": 0.7923709103209589,
+          "qValue": 0.9302464458600279
         },
         {
           "direction": "attention_to_return",
           "lag": 4,
-          "fStatistic": 0.29156176074465534,
-          "pValue": 0.8834802595125737,
-          "qValue": 0.954126483727741
+          "fStatistic": 0.30798157498222617,
+          "pValue": 0.872671821085403,
+          "qValue": 0.9302464458600279
         },
         {
           "direction": "return_to_attention",
@@ -9666,8 +9670,8 @@
         {
           "direction": "return_to_attention",
           "lag": 2,
-          "fStatistic": 2.090762036429268,
-          "pValue": 0.12456530227019617,
+          "fStatistic": 2.0907620364292088,
+          "pValue": 0.12456530227020353,
           "qValue": 0.4830616361059114
         },
         {
