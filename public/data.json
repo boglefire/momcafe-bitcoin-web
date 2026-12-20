@@ -2,7 +2,7 @@
   "schemaVersion": 4,
   "timezone": "Asia/Seoul",
   "weekStart": "MON",
-  "updatedAt": "2026-12-19T18:04:18.058281+09:00",
+  "updatedAt": "2026-12-20T18:15:28.078171+09:00",
   "series": [
     {
       "week": "2016-03-07",
@@ -9554,23 +9554,23 @@
       "realizedVolatility": 10.093269441330635,
       "rangePct": 12.09502505862945,
       "priceObservations": 7,
-      "nextWeekClose": 46978.96,
-      "nextWeekReturn": -0.012391419513794966,
+      "nextWeekClose": 46373.97,
+      "nextWeekReturn": -0.025109736715971165,
       "periodStatus": "complete"
     },
     {
       "week": "2026-12-14",
       "postCount": 2,
-      "btcMean": 45228.19166666667,
-      "btcClose": 46978.96,
+      "btcMean": 45401.35,
+      "btcClose": 46373.97,
       "btcOpen": 47568.4,
       "btcHigh": 48001.9,
       "btcLow": 42450.0,
-      "btcVolume": 88218.93372551,
-      "btcExchangeClose": 46978.96,
-      "realizedVolatility": 6.477944150645653,
+      "btcVolume": 92180.23136374,
+      "btcExchangeClose": 46373.97,
+      "realizedVolatility": 6.69554141015479,
       "rangePct": 13.0786808009423,
-      "priceObservations": 6,
+      "priceObservations": 7,
       "nextWeekClose": null,
       "nextWeekReturn": null,
       "periodStatus": "in_progress"
@@ -9581,7 +9581,7 @@
       "week": "2026-12-14",
       "periodStatus": "in_progress",
       "posts": 2,
-      "btcClose": 46978.96,
+      "btcClose": 46373.97,
       "nextWeekReturn": null
     }
   },
@@ -9590,7 +9590,7 @@
     "price": {
       "status": "ok",
       "source": "Coinbase Exchange BTC-USD",
-      "observedThrough": "2026-12-19",
+      "observedThrough": "2026-12-20",
       "requestedDays": 29,
       "refreshFrom": "2026-12-07",
       "enrichment": "incremental",
@@ -9598,14 +9598,10 @@
       "ohlcvMethod": "coinbase_daily_kst_week_v4"
     },
     "posts": {
-      "status": "degraded",
+      "status": "ok",
       "sourceCount": 21,
       "refreshFrom": "2026-12-07",
-      "failures": [
-        "daum:ut:ConnectTimeout",
-        "daum:SqBK:ConnectTimeout",
-        "daum:YfAr:ConnectTimeout"
-      ]
+      "failures": []
     }
   },
   "meta": {
@@ -9635,30 +9631,30 @@
         {
           "direction": "attention_to_return",
           "lag": 1,
-          "fStatistic": 0.007669258318433545,
-          "pValue": 0.9302464458600279,
-          "qValue": 0.9302464458600279
+          "fStatistic": 0.006430494118386417,
+          "pValue": 0.9361146069838926,
+          "qValue": 0.9361146069838926
         },
         {
           "direction": "attention_to_return",
           "lag": 2,
-          "fStatistic": 0.1639549791691732,
-          "pValue": 0.8488213290008891,
-          "qValue": 0.9302464458600279
+          "fStatistic": 0.15477799755536886,
+          "pValue": 0.8566422867410117,
+          "qValue": 0.9361146069838926
         },
         {
           "direction": "attention_to_return",
           "lag": 3,
-          "fStatistic": 0.34558068272906717,
-          "pValue": 0.7923709103209589,
-          "qValue": 0.9302464458600279
+          "fStatistic": 0.34031449655760965,
+          "pValue": 0.7961892431838569,
+          "qValue": 0.9361146069838926
         },
         {
           "direction": "attention_to_return",
           "lag": 4,
-          "fStatistic": 0.30798157498222617,
-          "pValue": 0.872671821085403,
-          "qValue": 0.9302464458600279
+          "fStatistic": 0.30374662117354395,
+          "pValue": 0.8754818149438583,
+          "qValue": 0.9361146069838926
         },
         {
           "direction": "return_to_attention",
