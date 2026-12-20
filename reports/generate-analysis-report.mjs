@@ -216,7 +216,7 @@ const source = {
   id: "momcafe-analysis",
   label: "맘카페 × BTC 주간 분석 산출물 (public/data.json + lib/statistics.ts)",
   path: "reports/report-source.sql",
-  href: "https://github.com/yoonch9009/momcafe-bitcoin-web/blob/main/public/data.json",
+  href: "https://github.com/boglefire/momcafe-bitcoin-web/blob/main/public/data.json",
   query: {
     engine: "SQLite (node:sqlite)",
     language: "SQL",
