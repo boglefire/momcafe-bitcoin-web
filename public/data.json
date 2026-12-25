@@ -2,7 +2,7 @@
   "schemaVersion": 4,
   "timezone": "Asia/Seoul",
   "weekStart": "MON",
-  "updatedAt": "2026-12-24T19:11:30.575946+09:00",
+  "updatedAt": "2026-12-25T19:20:39.411822+09:00",
   "series": [
     {
       "week": "2016-03-07",
@@ -9571,23 +9571,23 @@
       "realizedVolatility": 6.6824541781191416,
       "rangePct": 13.0786808009423,
       "priceObservations": 7,
-      "nextWeekClose": 48244.1,
-      "nextWeekReturn": 0.039679674847557855,
+      "nextWeekClose": 50346.01,
+      "nextWeekReturn": 0.08497667707910184,
       "periodStatus": "complete"
     },
     {
       "week": "2026-12-21",
       "postCount": 0,
-      "btcMean": 47054.8375,
-      "btcClose": 48244.1,
+      "btcMean": 47900.522,
+      "btcClose": 50346.01,
       "btcOpen": 46402.86,
-      "btcHigh": 49500.0,
+      "btcHigh": 50519.52,
       "btcLow": 44424.52,
-      "btcVolume": 43882.1204126,
-      "btcExchangeClose": 48244.1,
-      "realizedVolatility": 7.849205827200055,
-      "rangePct": 11.424951805894601,
-      "priceObservations": 4,
+      "btcVolume": 62671.31343775,
+      "btcExchangeClose": 50346.01,
+      "realizedVolatility": 8.990021119920074,
+      "rangePct": 13.719900631453076,
+      "priceObservations": 5,
       "nextWeekClose": null,
       "nextWeekReturn": null,
       "periodStatus": "in_progress"
@@ -9598,7 +9598,7 @@
       "week": "2026-12-21",
       "periodStatus": "in_progress",
       "posts": 0,
-      "btcClose": 48244.1,
+      "btcClose": 50346.01,
       "nextWeekReturn": null
     }
   },
@@ -9607,7 +9607,7 @@
     "price": {
       "status": "ok",
       "source": "Coinbase Exchange BTC-USD",
-      "observedThrough": "2026-12-24",
+      "observedThrough": "2026-12-25",
       "requestedDays": 29,
       "refreshFrom": "2026-12-14",
       "enrichment": "incremental",
@@ -9648,30 +9648,30 @@
         {
           "direction": "attention_to_return",
           "lag": 1,
-          "fStatistic": 0.010754420787415224,
-          "pValue": 0.917441824483585,
-          "qValue": 0.917441824483585
+          "fStatistic": 0.017889939174171976,
+          "pValue": 0.8936458127094787,
+          "qValue": 0.8936458127094787
         },
         {
           "direction": "attention_to_return",
           "lag": 2,
-          "fStatistic": 0.13984976303940985,
-          "pValue": 0.8695194305301701,
-          "qValue": 0.917441824483585
+          "fStatistic": 0.12278898039167353,
+          "pValue": 0.8844742562550643,
+          "qValue": 0.8936458127094787
         },
         {
           "direction": "attention_to_return",
           "lag": 3,
-          "fStatistic": 0.35624375538352643,
-          "pValue": 0.7846435012664643,
-          "qValue": 0.917441824483585
+          "fStatistic": 0.3737257860608353,
+          "pValue": 0.7719941265452157,
+          "qValue": 0.8936458127094787
         },
         {
           "direction": "attention_to_return",
           "lag": 4,
-          "fStatistic": 0.3172123029658121,
-          "pValue": 0.866496738802809,
-          "qValue": 0.917441824483585
+          "fStatistic": 0.33189288472552725,
+          "pValue": 0.8565423677365898,
+          "qValue": 0.8936458127094787
         },
         {
           "direction": "return_to_attention",
