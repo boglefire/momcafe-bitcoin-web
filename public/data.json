@@ -2,7 +2,7 @@
   "schemaVersion": 4,
   "timezone": "Asia/Seoul",
   "weekStart": "MON",
-  "updatedAt": "2026-12-27T19:08:35.152998+09:00",
+  "updatedAt": "2026-12-28T20:15:51.734080+09:00",
   "series": [
     {
       "week": "2016-03-07",
@@ -9571,23 +9571,40 @@
       "realizedVolatility": 6.6824541781191416,
       "rangePct": 13.0786808009423,
       "priceObservations": 7,
-      "nextWeekClose": 49585.12,
-      "nextWeekReturn": 0.06857919287285164,
+      "nextWeekClose": 49249.08,
+      "nextWeekReturn": 0.061337396302166836,
       "periodStatus": "complete"
     },
     {
       "week": "2026-12-21",
       "postCount": 0,
-      "btcMean": 48274.12285714286,
-      "btcClose": 49585.12,
+      "btcMean": 48226.11714285715,
+      "btcClose": 49249.08,
       "btcOpen": 46402.86,
       "btcHigh": 50681.33,
       "btcLow": 44424.52,
-      "btcVolume": 74145.13271353,
-      "btcExchangeClose": 49585.12,
-      "realizedVolatility": 8.884628943449389,
+      "btcVolume": 79811.96816803,
+      "btcExchangeClose": 49249.08,
+      "realizedVolatility": 8.867097007163544,
       "rangePct": 14.084136418356351,
       "priceObservations": 7,
+      "nextWeekClose": 48301.11,
+      "nextWeekReturn": -0.019248481392951877,
+      "periodStatus": "complete"
+    },
+    {
+      "week": "2026-12-28",
+      "postCount": 1,
+      "btcMean": 48301.11,
+      "btcClose": 48301.11,
+      "btcOpen": 49249.08,
+      "btcHigh": 49403.66,
+      "btcLow": 47646.46,
+      "btcVolume": 5697.51036823,
+      "btcExchangeClose": 48301.11,
+      "realizedVolatility": 1.943614547965593,
+      "rangePct": 3.6879969676655966,
+      "priceObservations": 1,
       "nextWeekClose": null,
       "nextWeekReturn": null,
       "periodStatus": "in_progress"
@@ -9595,10 +9612,10 @@
   ],
   "kpis": {
     "latestWeek": {
-      "week": "2026-12-21",
+      "week": "2026-12-28",
       "periodStatus": "in_progress",
-      "posts": 0,
-      "btcClose": 49585.12,
+      "posts": 1,
+      "btcClose": 48301.11,
       "nextWeekReturn": null
     }
   },
@@ -9607,17 +9624,17 @@
     "price": {
       "status": "ok",
       "source": "Coinbase Exchange BTC-USD",
-      "observedThrough": "2026-12-27",
+      "observedThrough": "2026-12-28",
       "requestedDays": 29,
-      "refreshFrom": "2026-12-14",
+      "refreshFrom": "2026-12-21",
       "enrichment": "incremental",
-      "ohlcvCoverage": 564,
+      "ohlcvCoverage": 565,
       "ohlcvMethod": "coinbase_daily_kst_week_v4"
     },
     "posts": {
       "status": "ok",
       "sourceCount": 21,
-      "refreshFrom": "2026-12-14",
+      "refreshFrom": "2026-12-21",
       "failures": []
     }
   },
@@ -9633,14 +9650,14 @@
   "analysis": {
     "granger": {
       "status": "ok",
-      "observations": 563,
+      "observations": 564,
       "period": {
         "from": "2016-03-14",
-        "through": "2026-12-21"
+        "through": "2026-12-28"
       },
       "transform": "weekly diff(log1p(posts)) and log(close_t/close_t-1)",
       "adfPValues": {
-        "attentionChange": 2.5400538681997766e-30,
+        "attentionChange": 2.4695577366126967e-30,
         "btcReturn": 0.0
       },
       "multipleTesting": "Benjamini-Hochberg FDR across both directions and lags",
@@ -9648,58 +9665,58 @@
         {
           "direction": "attention_to_return",
           "lag": 1,
-          "fStatistic": 0.015136641668369973,
-          "pValue": 0.9021267230216098,
-          "qValue": 0.9021267230216098
+          "fStatistic": 0.01116486657863109,
+          "pValue": 0.9158868351484524,
+          "qValue": 0.9158868351484524
         },
         {
           "direction": "attention_to_return",
           "lag": 2,
-          "fStatistic": 0.12858812262365463,
-          "pValue": 0.8793622125390125,
-          "qValue": 0.9021267230216098
+          "fStatistic": 0.14431341521114424,
+          "pValue": 0.8656487632215906,
+          "qValue": 0.9158868351484524
         },
         {
           "direction": "attention_to_return",
           "lag": 3,
-          "fStatistic": 0.3672129172139804,
-          "pValue": 0.7767030432822014,
-          "qValue": 0.9021267230216098
+          "fStatistic": 0.38975845891872685,
+          "pValue": 0.760425412035175,
+          "qValue": 0.9158868351484524
         },
         {
           "direction": "attention_to_return",
           "lag": 4,
-          "fStatistic": 0.32644972505905206,
-          "pValue": 0.8602513545005079,
-          "qValue": 0.9021267230216098
+          "fStatistic": 0.35075666022601565,
+          "pValue": 0.8435371367056456,
+          "qValue": 0.9158868351484524
         },
         {
           "direction": "return_to_attention",
           "lag": 1,
-          "fStatistic": 0.5944351555065759,
-          "pValue": 0.4410349313035688,
-          "qValue": 0.8820698626071376
+          "fStatistic": 0.6153398858783153,
+          "pValue": 0.4331159944556319,
+          "qValue": 0.8662319889112639
         },
         {
           "direction": "return_to_attention",
           "lag": 2,
-          "fStatistic": 2.1682010427529192,
-          "pValue": 0.11534939468304214,
-          "qValue": 0.39453592771179985
+          "fStatistic": 2.171903958066077,
+          "pValue": 0.11492461915736177,
+          "qValue": 0.39571660019983473
         },
         {
           "direction": "return_to_attention",
           "lag": 3,
-          "fStatistic": 1.7900447301583204,
-          "pValue": 0.14795097289192494,
-          "qValue": 0.39453592771179985
+          "fStatistic": 1.7876947665179557,
+          "pValue": 0.14839372507493803,
+          "qValue": 0.39571660019983473
         },
         {
           "direction": "return_to_attention",
           "lag": 4,
-          "fStatistic": 2.0191569933550872,
-          "pValue": 0.09039680537481862,
-          "qValue": 0.39453592771179985
+          "fStatistic": 2.0270994888277416,
+          "pValue": 0.0892655280124173,
+          "qValue": 0.39571660019983473
         }
       ],
       "note": "Granger precedence is not proof of economic causality."
